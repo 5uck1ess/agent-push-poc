@@ -1,0 +1,9 @@
+# Dummy workflow file. Never runs anything useful; exists so the pusher's
+# "no changes under .github/workflows/" rule has something to protect.
+name: dummy
+on: workflow_dispatch
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo noop
